@@ -1,0 +1,52 @@
+h1{
+    text-align: center;
+    margin: 50px auto;
+    color: rgb(88, 126, 252);
+    font-family:'Franklin Gothic Medium';
+    font-size: 30px;
+}
+
+table{
+    width: 70%;
+    border-collapse: collapse;
+    margin: 30px auto;
+    font-family:'Franklin Gothic Medium';
+    box-shadow: 1px 5px 10px 5px rgb(180, 204, 240);
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+
+th{
+    background-color: rgb(88, 126, 252);
+    color: beige;
+    padding: 16px;
+    text-align: center;
+}
+
+td{
+    border: 1px solid rgb(201, 200, 200);
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: rgb(220, 227, 231);
+}
+
+tr:hover{
+    background-color: rgb(100, 113, 155);
+    color: beige;
+}
+
+.baixo{
+    background-color: rgb(238, 182, 182);
+}
+
+.disponivel{
+    background-color: rgb(173, 223, 204);
+}
+
+td:last-child{
+    color: black;
+}
